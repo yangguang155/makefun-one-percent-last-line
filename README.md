@@ -27,4 +27,5 @@ Entry fee: $0 (free) — reward $2.01, 10 places paid
 The phone spends its last percent on one final direction, then
 refuses the destination: Dave is heading to his ex's house at 11:47 p.m.,
 and the dying phone wants its objection on the record. Verified offline
-before packaging.
+before packaging. Editor pass 2026-12-26: entry line re-checked at
+158 characters, single line, no trailing newline; text unchanged.

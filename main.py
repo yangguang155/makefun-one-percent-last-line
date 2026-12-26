@@ -3,6 +3,9 @@
 
 Running this file writes that single line, exactly as entered, into
 entry.txt inside the output folder the sandbox provides.
+Editor note (2026-12-26): entry text unchanged; packaging verified
+offline before submission — exactly one line, no trailing newline,
+written as UTF-8 so the em dash survives intact.
 """
 
 import os
