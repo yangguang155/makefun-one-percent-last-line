@@ -29,3 +29,4 @@ refuses the destination: Dave is heading to his ex's house at 11:47 p.m.,
 and the dying phone wants its objection on the record. Verified offline
 before packaging. Editor pass 2026-12-26: entry line re-checked at
 158 characters, single line, no trailing newline; text unchanged.
+Second editor pass confirmed the badges point at this bounty and repo.
